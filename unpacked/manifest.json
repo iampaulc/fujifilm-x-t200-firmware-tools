@@ -1,0 +1,77 @@
+{
+  "source": "FWUP0023.DAT",
+  "sha256": "479b4b46e858ae97a1b5359c91bc784b99188be0f2c840ba3b909a8f296ecc17",
+  "kind": "LENGTH=",
+  "sections": [
+    {
+      "index": 0,
+      "headerOffset": 0,
+      "dataOffset": 256,
+      "length": 11038720,
+      "version": "C8132-v93",
+      "dvr": "1.16",
+      "flashOffset": 0,
+      "expectedSum": 1298873087,
+      "actualSum": 1298873087,
+      "sumMatches": true,
+      "headerLine": "LENGTH=11038720 C8132 VER=C8132-v93 DVR=1.16 SUM=1298873087 IPL PTBL SUB1 ND1",
+      "file": "section_00_0x100.bin"
+    },
+    {
+      "index": 1,
+      "headerOffset": 11038980,
+      "dataOffset": 11039232,
+      "length": 131072,
+      "version": "C8132-v93",
+      "dvr": "1.16",
+      "flashOffset": 0,
+      "expectedSum": 7567489,
+      "actualSum": 7567489,
+      "sumMatches": true,
+      "headerLine": "LENGTH=131072 C8132 VER=C8132-v93 DVR=1.16 SUM=7567489",
+      "file": "section_01_0xa87200.bin"
+    },
+    {
+      "index": 2,
+      "headerOffset": 11170309,
+      "dataOffset": 11170560,
+      "length": 4096,
+      "version": "C8132-v93",
+      "dvr": null,
+      "flashOffset": 0,
+      "expectedSum": 2500,
+      "actualSum": 2500,
+      "sumMatches": true,
+      "headerLine": "LENGTH=4096  C8132 VER=C8132-v93 SUM=2500",
+      "file": "section_02_0xaa7300.bin"
+    },
+    {
+      "index": 3,
+      "headerOffset": 11174661,
+      "dataOffset": 11174912,
+      "length": 1578223,
+      "version": "C8132-v93",
+      "dvr": "1.16",
+      "flashOffset": 0,
+      "expectedSum": 164722997,
+      "actualSum": 164722997,
+      "sumMatches": true,
+      "headerLine": "LENGTH=1578223 C8132 VER=C8132-v93 DVR=1.16 SUM=164722997",
+      "file": "section_03_0xaa8400.bin"
+    },
+    {
+      "index": 4,
+      "headerOffset": 12753139,
+      "dataOffset": 12753152,
+      "length": 17840128,
+      "version": "C8132-v93",
+      "dvr": "1.16",
+      "flashOffset": 31457280,
+      "expectedSum": 1601122028,
+      "actualSum": 1601115786,
+      "sumMatches": false,
+      "headerLine": "LENGTH=17840128 C8132 VER=C8132-v93 DVR=1.16 SUM=1601122028 OFFSET=31457280",
+      "file": "section_04_0xc29900.bin"
+    }
+  ]
+}
